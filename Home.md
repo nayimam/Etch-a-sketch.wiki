@@ -8,13 +8,13 @@ The project requires a 16x16 grid inside a container. When squares in that grid 
 
 My plan is start small and scale up.
 ## The Plan
-1) Create a grid using the four methods mentioned on the project plan: 
+1) Create a grid using one of the four methods mentioned on the project plan: 
     * float clear
-    *   inline-block
-    *  flexbox
+    *  inline-block
+    *  flexbox (I ended up using flexbox and JavaScript in the DOM)
      * CSS grid
 2) Change color of squares in the grid by hovering over them
 3) Randomize the color between each square that's hovered over
 4) Apply 10% additional grayscale each time a square is hovered over
-5) Allow player to pick the grid size 
+5) Allow player to pick the grid size
 6) Place grid in a container, then finish styling the website
